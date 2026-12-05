@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0a0f;
+  --panel: #12121a;
+  --border: #1f1f2e;
+  --accent: #22d3ee;
+  --accent2: #a78bfa;
+  --text: #e5e7eb;
+  --muted: #8b8b9e;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+
+.glow {
+  box-shadow: 0 0 40px -10px rgba(34, 211, 238, 0.35);
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: all 0.25s ease;
+}
+.card:hover {
+  border-color: rgba(34, 211, 238, 0.5);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 40px -15px rgba(34, 211, 238, 0.4);
+}
+
+.badge {
+  font-family: ui-monospace, monospace;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
